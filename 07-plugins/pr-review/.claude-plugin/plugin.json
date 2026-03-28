@@ -1,0 +1,13 @@
+{
+  "name": "pr-review",
+  "description": "Complete PR review workflow with security, testing, and documentation checks",
+  "version": "1.0.0",
+  "author": "Claude Code Community",
+  "license": "MIT",
+  "components": {
+    "commands": ["commands/*.md"],
+    "agents": ["agents/*.md"],
+    "hooks": ["hooks/*.sh"],
+    "mcp": ["mcp/*.json"]
+  }
+}

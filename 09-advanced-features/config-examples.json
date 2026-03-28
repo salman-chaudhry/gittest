@@ -1,0 +1,60 @@
+{
+  "examples": {
+    "planning_mode_default": {
+      "description": "Set planning mode as default permission mode",
+      "settings": {
+        "permissions": {
+          "defaultMode": "plan"
+        }
+      }
+    },
+    "auto_mode_with_rules": {
+      "description": "Auto mode with custom allow/deny rules",
+      "settings": {
+        "permissions": {
+          "defaultMode": "auto",
+          "allow": [
+            "Bash(npm test:*)",
+            "Bash(npm run lint:*)",
+            "Read",
+            "Glob",
+            "Grep"
+          ],
+          "deny": [
+            "Bash(rm -rf:*)",
+            "Bash(git push --force:*)"
+          ]
+        }
+      }
+    },
+    "background_tasks": {
+      "description": "Configure background task defaults",
+      "settings": {
+        "backgroundTasks": {
+          "enabled": true,
+          "maxConcurrent": 3,
+          "defaultTimeout": 300000
+        }
+      }
+    },
+    "extended_thinking": {
+      "description": "Default extended thinking configuration",
+      "settings": {
+        "thinking": {
+          "effort": "high",
+          "maxTokens": 16000
+        }
+      }
+    },
+    "session_management": {
+      "description": "Session configuration",
+      "settings": {
+        "sessions": {
+          "autoName": true,
+          "autoCheckpoint": true,
+          "checkpointRetentionDays": 30
+        }
+      }
+    }
+  }
+}

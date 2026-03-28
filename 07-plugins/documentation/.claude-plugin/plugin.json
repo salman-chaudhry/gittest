@@ -1,0 +1,13 @@
+{
+  "name": "documentation",
+  "description": "Comprehensive documentation generation and maintenance",
+  "version": "1.0.0",
+  "author": "Claude Code Community",
+  "license": "MIT",
+  "components": {
+    "commands": ["commands/*.md"],
+    "agents": ["agents/*.md"],
+    "mcp": ["mcp/*.json"],
+    "templates": ["templates/*.md"]
+  }
+}
