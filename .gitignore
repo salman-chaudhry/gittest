@@ -51,3 +51,6 @@ promo-video/
 
 # Lock files
 uv.lock
+
+# O*NET database files (download via data/onet/download_onet.py)
+data/onet/*.xlsx
